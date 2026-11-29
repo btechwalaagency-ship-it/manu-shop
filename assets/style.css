@@ -249,3 +249,10 @@ text-decoration:none;margin-left:auto}
 @media (max-width:879px){
   .logo__text em{font-size:.6rem}
 }
+
+/* Photos are served as WebP with a JPEG fallback inside <picture>. The
+   wrapper takes no part in layout, so the <img> inside keeps behaving
+   exactly as a direct child of the card or hero - negative margins,
+   grid placement and display:none rules included. */
+picture{display:contents}
+picture>source{display:none}
